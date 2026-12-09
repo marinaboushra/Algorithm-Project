@@ -1,0 +1,24 @@
+--------------------------------
+Test Case: 1 switches
+Minimum number of moves: 1
+Toggle sequence: [1]
+
+--------------------------------
+Test Case: 2 switches
+Minimum number of moves: 2
+Toggle sequence: [1, 2]
+
+--------------------------------
+Test Case: 3 switches
+Minimum number of moves: 5
+Toggle sequence: [3, 1, 3, 2, 3]
+
+--------------------------------
+Test Case: 4 switches
+Minimum number of moves: 10
+Toggle sequence: [3, 4, 1, 4, 3, 4, 2, 4, 3, 4]
+
+--------------------------------
+Test Case: 5 switches
+Minimum number of moves: 21
+Toggle sequence: [5, 3, 5, 4, 5, 1, 5, 4, 5, 3, 5, 4, 5, 2, 5, 4, 5, 3, 5, 4, 5]
