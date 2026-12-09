@@ -59,7 +59,6 @@ static void runTest(String name, int[][] points, boolean s) {
                 list.add(new int[]{x, y});
             }
         }
-
         runTest("Test 6: 1000 random points",
                 list.toArray(new int[0][]), true);
     }
